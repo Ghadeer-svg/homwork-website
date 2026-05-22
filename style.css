@@ -1,0 +1,65 @@
+body, html{
+   height:100%;
+   margin:0;
+   font-size:16px;
+   font-family:"Lato" , sans-serif;
+   font-weight:400;
+   line-height:1.80em;
+   color:#f4f1f1;
+   background-color: #9fb9b7;
+}
+
+.topnav {
+  overflow:hidden;
+  background-color:#333;
+}
+
+.topnav a {
+  display: inline;
+  color: #1affa3;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+.topnav a :hover {
+  background-color:#111;
+}
+
+.pimg1, .pimg2, .pimg3, {
+  position:relative;
+  opacity: 0.70;
+  background-position:center;
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-attachment:fixed;
+}
+
+.pimg1 {
+  background-image:url("https://www.bing.com/ck/a?!&&p=8a4e913021028482a149e9a4492f4644f14b664b4fca2f6f7b1aeb4130472520JmltdHM9MTc3OTMyMTYwMA&ptn=3&ver=2&hsh=4&fclid=3b9f4b10-6b60-6fe7-3547-5c276a786e43&u=a1L2ltYWdlcy9zZWFyY2g_cT1jdXRlK2NvZGVyK2ltYWdlK3BuZyZpZD1CQ0IwRTZFNjc5ODM2NUUyNTc4M0JGQkE2RDA0M0NBMEFEMEQxQzM5JkZPUk09SVFGUkJB");
+  min-height:100%;
+}
+
+.pimg2 {
+  background-image:url("");
+  min-height:400px;
+}
+
+.pimg3 {
+  background-image:url("");
+  min-height:400px;
+}
+
+.section {
+  text-align:center;
+  padding:50px 80px;
+}
+
+.section-light{
+  background-color:#f4f4f4
+  color:#666
+}
+
+.section-dark{
+  background-color:#282e34;
+  color:#ddd;
+}
